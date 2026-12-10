@@ -1,0 +1,209 @@
+/* Blindspot public pages. System fonts only (no web fonts), colours from the app theme
+   (apps/mobile/src/theme/colors.ts). Text contrast is at least 4.5:1 in both schemes. */
+
+:root {
+  color-scheme: light dark;
+  --bg: #f3ecdd;          /* paper */
+  --surface: #fbf7ef;
+  --text: #0d0e11;        /* ink900 */
+  --muted: #4a4f5a;       /* ink500 */
+  --line: #c9bfa9;
+  --link: #b23218;        /* signalInk */
+  --accent: #ff5533;      /* signal */
+  --on-accent: #0d0e11;
+  --head-bg: #0d0e11;
+  --head-text: #f3ecdd;
+  --focus: #0d0e11;
+  --error: #a3240f;
+  --ok: #1f6b4a;
+  --mark: #ffe14d;        /* highlighter */
+  --font: system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans", "Noto Sans Arabic", Tahoma, Arial, sans-serif;
+  --mono: ui-monospace, "Cascadia Mono", Consolas, "Liberation Mono", Menlo, monospace;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #16181d;        /* ink800 */
+    --surface: #22252c;   /* ink700 */
+    --text: #f3ecdd;
+    --muted: #c4c8cf;
+    --line: #4a4f5a;
+    --link: #ff9a80;
+    --head-bg: #0d0e11;
+    --focus: #f3ecdd;
+    --error: #ff9a80;
+    --ok: #7fe9c0;
+  }
+}
+
+*,
+*::before,
+*::after { box-sizing: border-box; }
+
+[hidden] { display: none !important; }
+
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font);
+  font-size: 1.0625rem;
+  line-height: 1.6;
+  overflow-wrap: break-word;
+}
+
+.wrap { max-width: 46rem; margin: 0 auto; padding: 0 1rem; }
+
+a { color: var(--link); text-decoration-thickness: 1px; text-underline-offset: 0.15em; }
+a:hover { text-decoration-thickness: 2px; }
+
+:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; border-radius: 2px; }
+main:focus { outline: none; }
+
+.skip {
+  position: absolute;
+  left: 0.5rem;
+  top: -100px;
+  z-index: 10;
+  padding: 0.5rem 0.75rem;
+  background: var(--surface);
+  color: var(--text);
+}
+.skip:focus { top: 0.5rem; }
+
+/* ---- header and footer */
+.site-header { background: var(--head-bg); color: var(--head-text); border-bottom: 4px solid var(--accent); }
+.site-header .wrap { display: flex; flex-wrap: wrap; align-items: center; gap: 0.25rem 1.25rem; padding-top: 0.75rem; padding-bottom: 0.75rem; }
+.site-header a { color: var(--head-text); }
+.site-header :focus-visible { outline-color: var(--head-text); }
+.brand { font-weight: 800; font-size: 1.25rem; letter-spacing: 0.02em; text-decoration: none; }
+.site-nav ul { display: flex; flex-wrap: wrap; gap: 0.25rem 1rem; margin: 0; padding: 0; list-style: none; }
+.site-nav a { text-decoration: none; padding: 0.25rem 0; display: inline-block; }
+.site-nav a:hover,
+.site-nav a[aria-current="page"] { text-decoration: underline; text-underline-offset: 0.3em; }
+
+.site-footer { margin-top: 3rem; padding: 1.5rem 0 2rem; border-top: 1px solid var(--line); color: var(--muted); font-size: 0.95rem; }
+.site-footer p { margin: 0.25rem 0; }
+
+/* ---- draft banner (preview builds only) */
+.draft-banner { background: var(--mark); color: #0d0e11; border-bottom: 2px solid #0d0e11; }
+.draft-banner .wrap { padding-top: 0.75rem; padding-bottom: 0.75rem; }
+.draft-banner p { margin: 0; }
+.draft-banner a { color: #0d0e11; }
+mark.todo { background: var(--mark); color: #0d0e11; padding: 0 0.15em; }
+
+/* ---- document text */
+main { display: block; padding: 1.5rem 0 0; }
+h1, h2, h3 { line-height: 1.25; margin: 2rem 0 0.75rem; }
+h1 { font-size: 1.9rem; margin-top: 0.5rem; }
+h2 { font-size: 1.4rem; padding-top: 0.5rem; border-top: 1px solid var(--line); }
+h3 { font-size: 1.15rem; }
+p, ul, ol { margin: 0 0 1rem; }
+ul, ol { padding-inline-start: 1.5rem; }
+li { margin: 0.25rem 0; }
+li > ul, li > ol { margin: 0.25rem 0 0; }
+code { font-family: var(--mono); font-size: 0.92em; background: var(--surface); padding: 0.05em 0.3em; border-radius: 3px; }
+hr { border: 0; border-top: 1px solid var(--line); margin: 2rem 0; }
+blockquote { margin: 0 0 1rem; padding: 0.5rem 1rem; border-inline-start: 4px solid var(--line); background: var(--surface); }
+
+.toc { background: var(--surface); border: 1px solid var(--line); border-radius: 6px; padding: 0.75rem 1rem; margin: 1rem 0 1.5rem; }
+.toc h2 { font-size: 1rem; margin: 0 0 0.5rem; padding: 0; border: 0; }
+.toc ul { margin: 0; padding: 0; list-style: none; }
+.toc li { margin: 0.2rem 0; }
+
+.table-wrap { overflow-x: auto; margin: 0 0 1.25rem; border: 1px solid var(--line); border-radius: 6px; background: var(--surface); }
+table { border-collapse: collapse; width: 100%; min-width: 30rem; font-size: 0.97rem; }
+th, td { text-align: start; vertical-align: top; padding: 0.5rem 0.75rem; border-bottom: 1px solid var(--line); }
+tbody tr:last-child td { border-bottom: 0; }
+th { background: var(--bg); }
+
+/* ---- home page links */
+.links { list-style: none; padding: 0; display: grid; gap: 0.75rem; }
+.links a { display: block; padding: 0.9rem 1rem; border: 2px solid var(--text); border-radius: 6px; background: var(--surface); color: var(--text); text-decoration: none; font-weight: 700; }
+.links a:hover { border-color: var(--accent); }
+.links span { display: block; font-weight: 400; color: var(--muted); }
+
+/* ---- delete-account page */
+.lang-nav { margin: 1rem 0 1.5rem; }
+.lang-nav p { margin: 0 0 0.25rem; font-weight: 700; }
+.lang-nav ul { display: flex; flex-wrap: wrap; gap: 0.25rem 1rem; margin: 0; padding: 0; list-style: none; }
+.lang-nav a { display: inline-block; padding: 0.2rem 0; }
+
+.lang-section { border-top: 1px solid var(--line); margin-top: 1.5rem; }
+.lang-section[dir="rtl"] { font-family: "Noto Sans Arabic", "Segoe UI", Tahoma, var(--font); line-height: 1.8; }
+
+.deletion { background: var(--surface); border: 2px solid var(--text); border-radius: 8px; padding: 1rem; margin: 1rem 0 1.5rem; }
+.deletion h3 { margin-top: 0; }
+.field { margin: 0 0 1rem; }
+.field label { display: block; font-weight: 700; margin-bottom: 0.25rem; }
+.hint { margin: 0 0 0.4rem; color: var(--muted); font-size: 0.95rem; }
+input[type="text"] {
+  width: 100%;
+  max-width: 24rem;
+  font: inherit;
+  font-family: var(--mono);
+  font-size: 1.1rem;
+  letter-spacing: 0.04em;
+  padding: 0.6rem 0.7rem;
+  color: var(--text);
+  background: var(--bg);
+  border: 2px solid var(--text);
+  border-radius: 6px;
+}
+input[aria-invalid="true"] { border-color: var(--error); }
+.check { display: flex; gap: 0.6rem; align-items: flex-start; flex-wrap: wrap; }
+.check input { width: 1.35rem; height: 1.35rem; margin: 0.15rem 0 0; flex: none; accent-color: var(--accent); }
+.check label { flex: 1 1 12rem; font-weight: 400; margin: 0; }
+.check .field-error { flex-basis: 100%; }
+.field-error { color: var(--error); font-weight: 700; margin: 0.35rem 0 0; }
+
+.button {
+  font: inherit;
+  font-weight: 700;
+  min-height: 2.75rem;
+  padding: 0.55rem 1.1rem;
+  border-radius: 6px;
+  border: 2px solid var(--text);
+  background: var(--text);
+  color: var(--bg);
+  cursor: pointer;
+}
+.button.danger { background: var(--accent); color: var(--on-accent); border-color: #0d0e11; }
+.button.secondary { background: transparent; color: var(--text); }
+.button:disabled { opacity: 0.55; cursor: not-allowed; }
+.actions { display: flex; flex-wrap: wrap; gap: 0.75rem; }
+
+.panel { margin: 0; }
+.panel h3:focus { outline: none; }
+.panel h3:focus-visible { outline: 3px solid var(--focus); }
+.result-ok h3 { color: var(--ok); }
+.result-error h3 { color: var(--error); }
+.status:empty { display: none; }
+.status { margin: 0.75rem 0 0; font-weight: 700; }
+.notice { margin: 0; font-weight: 700; }
+
+.visually-hidden {
+  position: absolute !important;
+  width: 1px; height: 1px;
+  padding: 0; margin: -1px;
+  overflow: hidden; clip: rect(0 0 0 0); clip-path: inset(50%);
+  white-space: nowrap; border: 0;
+}
+
+@media (max-width: 30rem) {
+  body { font-size: 1rem; }
+  h1 { font-size: 1.6rem; }
+  h2 { font-size: 1.25rem; }
+  .actions .button { flex: 1 1 100%; }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  html { scroll-behavior: smooth; }
+}
+
+@media print {
+  .site-header, .site-footer, .skip, .lang-nav, .deletion { display: none; }
+  body { background: #fff; color: #000; }
+}
