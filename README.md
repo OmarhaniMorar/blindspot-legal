@@ -9,6 +9,7 @@ Privacy policy, terms of use and account deletion for **Blindspot**, a party gam
 | Privacy policy | https://omarhanimorar.github.io/blindspot-legal/privacy/ |
 | Terms of use | https://omarhanimorar.github.io/blindspot-legal/terms/ |
 | Delete your account | https://omarhanimorar.github.io/blindspot-legal/delete-account/ |
+| Test Blindspot (closed test on Google Play) | https://omarhanimorar.github.io/blindspot-legal/testers/ · Arabic: https://omarhanimorar.github.io/blindspot-legal/testers/ar/ |
 
 **Contact:** blindspot.supports@gmail.com
 

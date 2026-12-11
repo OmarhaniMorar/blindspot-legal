@@ -207,3 +207,21 @@ input[aria-invalid="true"] { border-color: var(--error); }
   .site-header, .site-footer, .skip, .lang-nav, .deletion { display: none; }
   body { background: #fff; color: #000; }
 }
+
+/* /testers and /testers/ar: the two-step guide to the closed test */
+html[dir="rtl"] body { font-family: "Noto Sans Arabic", "Segoe UI", Tahoma, var(--font); line-height: 1.8; }
+.lang-switch { margin: 0 0 1rem; font-weight: 700; }
+.need { background: var(--surface); border: 1px solid var(--line); border-radius: 6px; padding: 0.75rem 1rem; margin: 1rem 0 1.5rem; }
+.need p { margin: 0 0 0.25rem; font-weight: 700; }
+.need ul { margin: 0; }
+.steps { list-style: none; padding: 0; margin: 0 0 1.5rem; display: grid; gap: 1rem; }
+.step { background: var(--surface); border: 2px solid var(--text); border-radius: 8px; padding: 1rem; }
+.step h3 { margin: 0 0 0.5rem; display: flex; gap: 0.6rem; align-items: center; font-size: 1.2rem; line-height: 1.3; }
+.step-num { flex: none; display: inline-grid; place-items: center; width: 2rem; height: 2rem; border-radius: 50%; background: var(--accent); color: var(--on-accent); font-weight: 800; }
+.step .hint { margin-bottom: 0.4rem; }
+.step .hint:last-child { margin-bottom: 0; }
+a.button { display: inline-block; text-decoration: none; text-align: center; }
+a.button:hover { background: transparent; color: var(--text); }
+@media (max-width: 30rem) {
+  .step a.button { display: block; }
+}
