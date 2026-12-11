@@ -8,7 +8,6 @@
 <title>Blindspot privacy policy</title>
 <meta name="description" content="What information the Blindspot app and its online service process, why, for how long, and your choices.">
 <meta name="color-scheme" content="light dark">
-<meta name="robots" content="noindex">
 <link rel="icon" href="/blindspot-legal/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="/blindspot-legal/style.css">
 </head>
@@ -18,11 +17,10 @@
 <a class="brand" href="/blindspot-legal/">Blindspot</a>
 <nav class="site-nav" aria-label="Site"><ul><li><a href="/blindspot-legal/privacy/" aria-current="page">Privacy</a></li><li><a href="/blindspot-legal/terms/">Terms</a></li><li><a href="/blindspot-legal/delete-account/">Delete account</a></li></ul></nav>
 </div></header>
-<div class="draft-banner" role="note"><div class="wrap"><p><strong>Draft — not yet approved by the publisher.</strong> This is a preview for review: the text is not in effect, and highlighted items are still to be decided.</p></div></div>
 <main id="main" tabindex="-1"><div class="wrap">
 <h1 id="blindspot-privacy-policy">Blindspot privacy policy</h1>
-<p><strong>Effective date:</strong> <bdi><mark class="todo">[publisher to confirm: effective date]</mark></bdi></p>
-<p>This policy explains what information the Blindspot app (&quot;Blindspot&quot;, &quot;the app&quot;, &quot;we&quot;) and its online service process, why, where, for how long, and what you can do about it. Blindspot is published by <bdi><mark class="todo">[publisher to confirm: the publisher&#39;s legal name, as shown as the developer on Google Play, and postal address]</mark></bdi>. Contact: <bdi><a href="mailto:blindspot.supports@gmail.com">blindspot.supports@gmail.com</a></bdi>.</p>
+<p><strong>Effective date:</strong> 11 December 2026</p>
+<p>This policy explains what information the Blindspot app (&quot;Blindspot&quot;, &quot;the app&quot;, &quot;we&quot;) and its online service process, why, where, for how long, and what you can do about it. Blindspot is published by Omar Hani Hafith Marar, an individual developer in Jordan. Contact: <bdi><a href="mailto:blindspot.supports@gmail.com">blindspot.supports@gmail.com</a></bdi>.</p>
 <nav class="toc" aria-labelledby="toc-title"><h2 id="toc-title">Contents</h2><ul><li><a href="#the-short-version">The short version</a></li><li><a href="#1-information-stored-only-on-your-phone">1. Information stored only on your phone</a></li><li><a href="#2-information-our-online-service-processes">2. Information our online service processes</a></li><li><a href="#3-why-we-process-it-legal-bases">3. Why we process it (legal bases)</a></li><li><a href="#4-who-receives-it">4. Who receives it</a></li><li><a href="#5-how-long-we-keep-it">5. How long we keep it</a></li><li><a href="#6-deleting-your-account">6. Deleting your account</a></li><li><a href="#7-your-choices-and-rights">7. Your choices and rights</a></li><li><a href="#8-children">8. Children</a></li><li><a href="#9-security">9. Security</a></li><li><a href="#10-changes">10. Changes</a></li><li><a href="#11-contact">11. Contact</a></li></ul></nav>
 <h2 id="the-short-version">The short version</h2>
 <ul>
@@ -54,7 +52,7 @@
 <h2 id="2-information-our-online-service-processes">2. Information our online service processes</h2>
 <h3 id="21-guest-account">2.1 Guest account</h3>
 <p>When you first open an online feature, the app asks our server to create a guest account. The server generates a random user ID, a random login name in e-mail format at a domain that cannot receive mail (<code>…@guest.blindspot.invalid</code>) and a random password, and stores the language your app was set to. These details are sent back to your phone (section 1) and used to sign in. You never type them and they do not identify you outside Blindspot.</p>
-<p>Our sign-in provider (Supabase Auth) records, for each sign-in session, the time, the IP address and the device&#39;s user-agent string, and keeps an audit log of sign-in events with the IP address.</p>
+<p>Our sign-in provider (Supabase Auth) records, for each sign-in session, the time, the IP address and the device&#39;s user-agent string. Sign-in events, with the IP address, are also written to the server logs (2.5).</p>
 <h3 id="22-profile-progress-and-items">2.2 Profile, progress and items</h3>
 <ul>
 <li><strong>Nickname and suspect look</strong> (the avatar parts you equip). Other players in your online rooms see them. Nicknames are checked automatically against a list of offensive and impersonating terms in 8 languages and are refused if they match.</li>
@@ -93,7 +91,7 @@
 <h3 id="29-account-deletion-and-messages-to-us">2.9 Account deletion and messages to us</h3>
 <ul>
 <li>When an account is deleted, we keep a minimal record described in section 6.</li>
-<li>If you write to us, we use your e-mail address and your message only to answer you and to handle your request. <bdi><mark class="todo">[publisher to confirm: how long support e-mails are kept]</mark></bdi></li>
+<li>If you write to us, we use your e-mail address and your message only to answer you and to handle your request. Our support mailbox is a Gmail account, so your e-mail is stored by Google (section 4).</li>
 </ul>
 <p>We use this information only to provide and secure the game. We do not use it to profile you, to advertise or to sell anything.</p>
 <h2 id="3-why-we-process-it-legal-bases">3. Why we process it (legal bases)</h2>
@@ -107,32 +105,32 @@
 <li><strong>Other players</strong> in your online rooms see your nickname, your look, your presence, your typed questions and answers, the results of polls and votes (including, at the end of a round, who voted for the impostor) and your score. They do not see your reports or your blocks.</li>
 <li><strong>Our moderators</strong> see what is described in section 2.5 and the reports in section 2.7.</li>
 <li><strong>Supabase, Inc.</strong> runs our database, sign-in, real-time messaging, server functions and file storage as our service provider (data processor), on Amazon Web Services. The database is in the Singapore region. Server functions run in the Supabase region closest to you and then talk to the database. Supabase&#39;s network traffic passes through Cloudflare. Supabase lists its subprocessors at <a href="https://supabase.com/legal/subprocessors">https://supabase.com/legal/subprocessors</a>.</li>
-<li><strong>Cloudflare</strong> hosts these web pages; like any web host, it processes your IP address to deliver them. When you use the account deletion form, your browser sends the transfer code you type directly to our server at Supabase.</li>
+<li><strong>GitHub</strong> (GitHub Pages) hosts these web pages; like any web host, it processes your IP address to deliver them. When you use the account deletion form, your browser sends the transfer code you type directly to our server at Supabase.</li>
+<li><strong>Google</strong> provides our support mailbox (Gmail). If you write to us, your e-mail is stored there.</li>
 <li><strong>Authorities</strong>, only if the law requires it.</li>
 </ul>
 <p>We do not share your information with anyone else. There are no advertising, analytics, crash-reporting or social SDKs in the app, and no third-party scripts, fonts or analytics on these web pages.</p>
-<p>Because the database is in Singapore, your information is processed outside your country. <bdi><mark class="todo">[publisher to confirm: the safeguard for international transfers, for example Supabase&#39;s Data Processing Addendum
-with Standard Contractual Clauses]</mark></bdi></p>
+<p>Because the database is in Singapore, your information is processed outside your country.</p>
 <h2 id="5-how-long-we-keep-it">5. How long we keep it</h2>
 <div class="table-wrap" role="region" tabindex="0" aria-label="Table: 5. How long we keep it">
 <table>
 <thead><tr><th scope="col">Information</th><th scope="col">Kept for</th></tr></thead>
 <tbody>
-<tr><td>Guest account, profile, terms acceptance, progress, items, match history, room membership history</td><td>While the account exists. <bdi><mark class="todo">[publisher to confirm: an automatic clean-up of abandoned guest accounts exists but is switched off. If it is switched on, say so here: guest accounts with no activity for 120 days, no purchases with coins and no more than the starter coins are deleted with all their data.]</mark></bdi></td></tr>
+<tr><td>Guest account, profile, terms acceptance, progress, items, match history, room membership history</td><td>While the account exists. We do not delete inactive accounts automatically: an account stays until it is deleted (section 6).</td></tr>
 <tr><td>Moderation records attached to an account (suspensions, moderator notes, coin and item adjustments)</td><td>While the account exists</td></tr>
-<tr><td>Moderation log (the record of each moderator action: moderator, time, reason, what changed)</td><td><bdi><mark class="todo">[publisher to confirm: retention period. Today the log has no automatic deletion and is kept after an account is deleted; it names the account only by its ID.]</mark></bdi></td></tr>
+<tr><td>Moderation log (the record of each moderator action: moderator, time, reason, what changed)</td><td>No fixed period: it is not deleted automatically, and it stays after an account is deleted. Entries name the account by its ID and can include a nickname a moderator replaced and a moderator&#39;s note.</td></tr>
 <tr><td>Room game state, including typed questions and answers</td><td>Deleted 24 hours after the room closes. A room closes after 2 hours without activity in the lobby or after a match, or after 1 hour without activity during a match.</td></tr>
-<tr><td>Reports about a player</td><td>Until the reported player&#39;s account is deleted. <bdi><mark class="todo">[publisher to confirm: a retention period for resolved reports, if they should not be kept that long]</mark></bdi></td></tr>
+<tr><td>Reports about a player</td><td>Until the reported player&#39;s account is deleted</td></tr>
 <tr><td>Reports you filed</td><td>Until the reported player&#39;s account is deleted. If you delete your account first, the report stays without your account ID (section 6).</td></tr>
 <tr><td>Blocks</td><td>Until you unblock the player or either account is deleted</td></tr>
-<tr><td>Minimal record of a deleted account (section 6)</td><td><bdi><mark class="todo">[publisher to confirm: retention period]</mark></bdi></td></tr>
+<tr><td>Minimal record of a deleted account (section 6)</td><td>No fixed period: it is not deleted automatically. It holds no nickname, profile or game data.</td></tr>
 <tr><td>Transfer codes (hash only)</td><td>7 days</td></tr>
 <tr><td>Rate-limit records (hashed IP addresses)</td><td>2 days</td></tr>
 <tr><td>Per-account game rate limits</td><td>About an hour</td></tr>
 <tr><td>Sign-in sessions (IP address, user-agent)</td><td>Until the session ends: sign-out, a transfer to another phone or account deletion</td></tr>
-<tr><td>Sign-in audit log (IP address)</td><td><bdi><mark class="todo">[publisher to confirm: no automatic deletion is configured yet; set a period, for example 90 days]</mark></bdi></td></tr>
-<tr><td>Server logs</td><td>7 days</td></tr>
+<tr><td>Server logs, including sign-in events (IP address)</td><td>7 days</td></tr>
 <tr><td>Aggregate operations metrics (counts, no personal data)</td><td>35 days; room status history 400 days</td></tr>
+<tr><td>E-mails you send us</td><td>As long as we need them to answer you and to keep a record of your request; then we delete them</td></tr>
 </tbody>
 </table>
 </div>
@@ -141,17 +139,17 @@ with Standard Contractual Clauses]</mark></bdi></p>
 <ul>
 <li><strong>In the app:</strong> Settings → Account → Delete account. The app leaves any online room you are in first.</li>
 <li><strong>On the web:</strong> on our <a href="/blindspot-legal/delete-account/">account deletion page</a>, with a transfer code created in the app (Settings → Account → Move to a new device).</li>
-<li><strong>Without the app and without a code:</strong> write to <bdi><a href="mailto:blindspot.supports@gmail.com">blindspot.supports@gmail.com</a></bdi>. Guest accounts have no e-mail address or password that you know, so we can delete an account only when we can reasonably tell that it is yours.</li>
+<li><strong>Without the app and without a code:</strong> write to <bdi><a href="mailto:blindspot.supports@gmail.com">blindspot.supports@gmail.com</a></bdi> with your nickname and roughly when you last played online. Guest accounts have no e-mail address or password that you know, so we delete an account this way only when we can reasonably tell that it is yours, and only once it has not been used for 14 days (an account that is still in use can be deleted in the app on that phone). We answer within 30 days.</li>
 </ul>
 <p>Deletion is <strong>immediate and cannot be undone.</strong> It deletes the guest account and everything linked to it: sign-in sessions, profile (nickname, look, terms acceptance), progress, coins and the coin ledger, items, commendations, statistics, your rows in match histories (yours and other players&#39;; the matches stay, with one player fewer), room memberships, rooms you hosted (an open room that other players are still in gets one of them as its new host instead), transfer codes, the blocks you made and other players&#39; blocks of you, the reports other players made about you, and the moderation records attached to the account.</p>
 <p>What we keep after deletion:</p>
 <ul>
-<li><strong>A minimal deletion record:</strong> the account&#39;s ID, when it was deleted, whether it was deleted in the app or on the web, and whether the account had suspensions or open reports. It contains no nickname, profile or game data. We keep it so that moderators know what happened to an account that was reported or suspended.</li>
+<li><strong>A minimal deletion record:</strong> the account&#39;s ID, when it was deleted, whether it was deleted in the app, on the web or at your request by e-mail, and whether the account had suspensions or open reports. It contains no nickname, profile or game data. We keep it so that moderators know what happened to an account that was reported or suspended.</li>
 <li><strong>Reports you filed</strong> about other players stay, so that moderators can finish handling them, but without your account ID. The reason and details you wrote stay in the report.</li>
 <li><strong>The moderation log</strong> keeps its entries about actions taken on the account (section 5).</li>
 <li><strong>Match records without players</strong> (date, number of players and rounds, game settings).</li>
 <li><strong>Room game state</strong> of rooms you played in, including what you typed, until it is deleted 24 hours after the room closes, as for every player.</li>
-<li><strong>Logs</strong> (server logs, the sign-in audit log and rate-limit records) until they expire (section 5).</li>
+<li><strong>Logs</strong> (server logs and rate-limit records) until they expire (section 5).</li>
 </ul>
 <h2 id="7-your-choices-and-rights">7. Your choices and rights</h2>
 <ul>
@@ -163,14 +161,13 @@ with Standard Contractual Clauses]</mark></bdi></p>
 <li>Depending on where you live, you may have the right to access, correct, export or delete your information, to object to or restrict its processing, and to complain to your data protection authority. Write to <bdi><a href="mailto:blindspot.supports@gmail.com">blindspot.supports@gmail.com</a></bdi>. Because guest accounts have no e-mail address, we may ask you to prove the account is yours, for example with a transfer code created in the app.</li>
 </ul>
 <h2 id="8-children">8. Children</h2>
-<p><bdi><mark class="todo">[publisher to confirm: the minimum age. The draft recommends 13 and over, see &quot;Target audience&quot; in the release
-notes.]</mark></bdi> Blindspot is a party game for groups and is not directed at children under that age. We do not knowingly collect information from them. The app never asks for age, real names or contact details. If you believe a child under that age has used the online features, contact us at <bdi><a href="mailto:blindspot.supports@gmail.com">blindspot.supports@gmail.com</a></bdi> and we will delete the account.</p>
+<p>The online features of Blindspot are for people aged <strong>13 and over</strong>. Blindspot is a party game for groups and is not directed at children under 13. We do not knowingly collect information from them. The app never asks for age, real names or contact details. If a child under 13 has used the online features, the account can be deleted in the app on that phone (Settings → Account → Delete account), or contact us at <bdi><a href="mailto:blindspot.supports@gmail.com">blindspot.supports@gmail.com</a></bdi> and we will help.</p>
 <h2 id="9-security">9. Security</h2>
 <p>All traffic between the app and our service is encrypted (HTTPS and secure WebSockets); release builds refuse unencrypted connections. Sign-in details on your phone are encrypted with a key held by the Android Keystore. On the server, each player can read only their own records and the rooms they are in; a player&#39;s view of a match is computed by the server and never contains the hidden information of other players. Reports and blocks cannot be read by other players. Transfer codes are stored only as hashes. No system is perfectly secure, but we work to protect your information.</p>
 <h2 id="10-changes">10. Changes</h2>
 <p>We will update this policy when the app or the service changes what it processes, change the effective date above and, for significant changes, tell you in the app or in the store listing.</p>
 <h2 id="11-contact">11. Contact</h2>
-<p><bdi><mark class="todo">[publisher to confirm: the publisher&#39;s legal name and postal address]</mark></bdi> · <bdi><a href="mailto:blindspot.supports@gmail.com">blindspot.supports@gmail.com</a></bdi></p>
+<p>Omar Hani Hafith Marar (individual developer), Jordan · <bdi><a href="mailto:blindspot.supports@gmail.com">blindspot.supports@gmail.com</a></bdi></p>
 </div></main>
 <footer class="site-footer"><div class="wrap">
 <p>Blindspot, a party game for Android · <a href="/blindspot-legal/privacy/">Privacy policy</a> · <a href="/blindspot-legal/terms/">Terms of use</a> · <a href="/blindspot-legal/delete-account/">Delete your account</a></p>
